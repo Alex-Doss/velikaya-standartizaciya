@@ -1,0 +1,10 @@
+{
+  "emeraldwalk.runonsave": {
+    "commands": [
+      {
+        "match": ".*\\.(md|csv|yml|yaml|json|cff)$",
+        "cmd": "powershell -NoProfile -ExecutionPolicy Bypass -File \"${workspaceFolder}\\tools\\publish.ps1\" -Auto -MinIntervalSeconds 120"
+      }
+    ]
+  }
+}

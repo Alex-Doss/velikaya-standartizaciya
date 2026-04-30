@@ -1,0 +1,33 @@
+canonical_language: ru
+fallback_language: ru
+translation_root: docs
+
+languages:
+  ru:
+    native_name: "Русский"
+    english_name: "Russian"
+    direction: "ltr"
+    status: "canonical"
+    path: "docs/ru"
+    maintainer: ""
+  en:
+    native_name: "English"
+    english_name: "English"
+    direction: "ltr"
+    status: "starter"
+    path: "docs/en"
+    maintainer: ""
+  de:
+    native_name: "Deutsch"
+    english_name: "German"
+    direction: "ltr"
+    status: "starter"
+    path: "docs/de"
+    maintainer: ""
+  uk:
+    native_name: "Українська"
+    english_name: "Ukrainian"
+    direction: "ltr"
+    status: "starter"
+    path: "docs/uk"
+    maintainer: ""

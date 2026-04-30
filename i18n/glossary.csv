@@ -1,0 +1,21 @@
+term_id,ru,en,de,uk,notes
+great_standardization,Великая Стандартизация,Great Standardization,Große Standardisierung,Велика Стандартизація,Project title
+human_centered,человеко-центричный,human-centered,menschenzentriert,людиноцентричний,Use for standards and design
+automation,автоматизация,automation,Automatisierung,автоматизація,
+artificial_intelligence,искусственный интеллект,artificial intelligence,künstliche Intelligenz,штучний інтелект,
+ai_short,ИИ,AI,KI,ШІ,Short form
+robotics,робототехника,robotics,Robotik,робототехніка,
+digital_twin,цифровой двойник,digital twin,digitaler Zwilling,цифровий двійник,
+living_conditions,условия жизни,living conditions,Lebensbedingungen,умови життя,
+working_conditions,условия труда,working conditions,Arbeitsbedingungen,умови праці,
+control_loop,контур контроля,control loop,Kontrollkreis,контур контролю,
+adaptation_protocol,протокол адаптации,adaptation protocol,Anpassungsprotokoll,протокол адаптації,
+human_in_the_loop,человек в контуре,human in the loop,Mensch im Regelkreis,людина в контурі,
+manual_mode,ручной режим,manual mode,manueller Modus,ручний режим,
+explainability,объяснимость,explainability,Erklärbarkeit,пояснюваність,
+accountability,подотчетность,accountability,Verantwortlichkeit,підзвітність,
+privacy,приватность,privacy,Datenschutz,приватність,
+consent,согласие,consent,Zustimmung,згода,
+accessibility,доступность,accessibility,Zugänglichkeit,доступність,
+interoperability,совместимость,interoperability,Interoperabilität,сумісність,
+risk_assessment,оценка рисков,risk assessment,Risikoanalyse,оцінка ризиків,

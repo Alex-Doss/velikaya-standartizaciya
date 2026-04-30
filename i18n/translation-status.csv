@@ -1,0 +1,15 @@
+source_path,ru,en,de,uk,priority,status,notes
+README.md,docs/ru/README.md,docs/en/README.md,docs/de/README.md,docs/uk/README.md,high,starter,Localized entry pages exist
+paper/00-abstract.md,docs/ru/paper/00-abstract.md,docs/en/paper/00-abstract.md,docs/de/paper/00-abstract.md,docs/uk/paper/00-abstract.md,high,translated,Initial translations added
+paper/01-introduction.md,paper/01-introduction.md,docs/en/paper/01-introduction.md,docs/de/paper/01-introduction.md,docs/uk/paper/01-introduction.md,high,partial,Russian canonical source remains in paper
+paper/02-methodology.md,paper/02-methodology.md,,,,high,pending,
+paper/03-reference-model.md,paper/03-reference-model.md,,,,high,pending,
+paper/04-implementation-roadmap.md,paper/04-implementation-roadmap.md,,,,medium,pending,
+paper/05-risks-and-ethics.md,paper/05-risks-and-ethics.md,,,,high,pending,
+paper/06-conclusion.md,paper/06-conclusion.md,,,,medium,pending,
+domains/README.md,domains/README.md,,,,high,pending,
+domains/domain-index.csv,domains/domain-index.csv,,,,high,pending,Domain names should be localized with stable IDs
+standards/README.md,standards/README.md,,,,medium,pending,
+automation-architecture/README.md,automation-architecture/README.md,,,,medium,pending,
+implementation/README.md,implementation/README.md,,,,medium,pending,
+ethics-and-law/README.md,ethics-and-law/README.md,,,,high,pending,
