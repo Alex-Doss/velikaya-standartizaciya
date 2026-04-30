@@ -7,6 +7,8 @@ desktop.ini
 .vscode/
 .cursor/
 tools/
+.agent-workspace/
+standardized-output/
 
 # Local/editor state
 .idea/

@@ -1,0 +1,21 @@
+id: great-standardization-base
+title: "Great Standardization Base Project Profile"
+version: "0.1.0"
+default_level: "L2"
+rules:
+  preserve_originals: true
+  publish_to_main: false
+  require_report: true
+  require_manifest: true
+  scan_for_secrets: true
+  allow_source_rewrite_by_default: false
+languages:
+  python:
+    extensions: [".py"]
+    quality_files: ["pyproject.toml", "requirements.txt", "tests/"]
+  php:
+    extensions: [".php"]
+    quality_files: ["composer.json", "tests/"]
+publication:
+  branch_prefix: "standardize"
+  target_directory: "standardized-projects"

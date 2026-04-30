@@ -1,0 +1,35 @@
+{
+  "github": {
+    "default_repository_url": "https://github.com/Alex-Doss/velikaya-standartizaciya.git",
+    "branch_prefix": "standardize",
+    "token": ""
+  },
+  "scan": {
+    "roots": [],
+    "max_depth": 6,
+    "min_score": 25,
+    "ignored_names": [
+      ".git",
+      ".idea",
+      ".vscode",
+      "__pycache__",
+      "node_modules",
+      "vendor",
+      "dist",
+      "build",
+      ".venv",
+      "venv"
+    ]
+  },
+  "standardization": {
+    "workspace_dir": "",
+    "target_directory": "standardized-projects",
+    "apply_source_headers": false
+  },
+  "schedule": {
+    "enabled": false,
+    "interval_minutes": 60,
+    "auto_publish": false
+  },
+  "published_fingerprints": []
+}
