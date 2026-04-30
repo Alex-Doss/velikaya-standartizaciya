@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Velikaya Standartizaciya"
+message: "If you use this research structure, please cite the repository."
+type: dataset
+authors:
+  - name: "Research contributors"
+abstract: "A scientific and project framework for human-centered standardization of living and working conditions for AI and robotics automation."
+keywords:
+  - standardization
+  - artificial intelligence
+  - robotics
+  - human-centered automation
+  - living conditions
+  - labor conditions
+license: "CC-BY-4.0"
+repository-code: "https://github.com/"

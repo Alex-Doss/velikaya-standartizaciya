@@ -1,0 +1,30 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local/editor state
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Runtime and generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+tmp/
+temp/
+*.log
+
+# Secrets and local publisher configuration
+.env
+.env.*
+*.pem
+*.key
+*.secret.*
+.github_publisher_config.json
+публикатор github_publisher_rewritten_v4.py
