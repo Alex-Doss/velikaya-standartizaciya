@@ -2,12 +2,17 @@
 Thumbs.db
 desktop.ini
 
+# Do not publish local service/project automation folders
+.github/
+.vscode/
+.cursor/
+tools/
+
 # Local/editor state
 .idea/
-.vscode/*
-!.vscode/extensions.json
-!.vscode/settings.json
-!.vscode/tasks.json
+.vs/
+*.code-workspace
+.history/
 *.swp
 *.swo
 
@@ -21,13 +26,26 @@ build/
 dist/
 tmp/
 temp/
+cache/
+.cache/
 *.log
+*.bak
+*.tmp
+*.zip
+*.7z
+*.rar
 
 # Secrets and local publisher configuration
 .env
 .env.*
 *.pem
 *.key
+*.p12
+*.pfx
+*.crt
+*.cer
 *.secret.*
+secrets/
+credentials/
 .github_publisher_config.json
 публикатор github_publisher_rewritten_v4.py
